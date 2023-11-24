@@ -1,0 +1,17 @@
+###  I. Project requirements
+
+
+
+###  II. Poster
+
+###  III. Usability Analysis
+
+###  IV. Future Work
+
+# Capability to bookmark a movie of choice
+# Capability to add new movies to the home page without the admin's interference
+# Forum of discussion free of choice for the users
+# Tags for movie filtering
+# Quick display of the movie abiding by copyright rules
+
+###  V. Video
