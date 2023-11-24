@@ -5,6 +5,8 @@
 
 #  II. Poster
 
+### ![](https://github.com/WL4949/ImageDump/blob/main/Infographic.jpg)
+
 #  III. Usability Analysis
 
 ### ![](https://github.com/WL4949/ImageDump/blob/main/Usability.jpg)
