@@ -20,4 +20,4 @@
 ### Quick display of the movie abiding by copyright rules
 
 #  V. Video
-##[Link to the presentation](https://youtu.be/N42c3CdR67k)
+[Link to the presentation](https://youtu.be/N42c3CdR67k)
